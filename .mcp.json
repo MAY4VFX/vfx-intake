@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "intake": {
+      "command": "uvx",
+      "args": [
+        "--from",
+        "git+https://github.com/MAY4VFX/vfx-intake@v0.1.0",
+        "vfx-intake-mcp"
+      ],
+      "env": {
+        "INTAKE_HOME": "${HOME}/.vfx-intake",
+        "INTAKE_LOG_DIR": "${HOME}/.vfx-intake/log"
+      }
+    }
+  }
+}

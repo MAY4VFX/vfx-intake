@@ -1,0 +1,14 @@
+{
+  "name": "vfx-intake",
+  "description": "vfx-intake — findings module for agents (MCP server + skills).",
+  "owner": {
+    "name": "MAY4VFX"
+  },
+  "plugins": [
+    {
+      "name": "vfx-intake",
+      "source": "./",
+      "description": "Findings module: MCP server `intake` + intake-* skills."
+    }
+  ]
+}

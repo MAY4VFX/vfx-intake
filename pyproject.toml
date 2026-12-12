@@ -1,0 +1,35 @@
+[build-system]
+requires = ["hatchling>=1.21"]
+build-backend = "hatchling.build"
+
+[project]
+name = "vfx-intake"
+dynamic = ["version"]
+description = "Findings for any agent: tasks for a person from their chats, calls and mail, shown as cards and taken into a tracker or the agent's memory."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "MAY4VFX" }]
+# vfx_intake.intake (the CLI) is stdlib only; `mcp` is needed by vfx_intake.intake_mcp (the `vfx-intake-mcp` server).
+dependencies = ["mcp>=1.12,<2"]
+
+[project.scripts]
+vfx-intake = "vfx_intake.intake:main"
+vfx-intake-mcp = "vfx_intake.intake_mcp:main"
+
+[project.urls]
+Repository = "https://github.com/MAY4VFX/vfx-intake"
+
+[tool.hatch.version]
+path = "vfx_intake/__init__.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["vfx_intake"]
+
+[tool.hatch.build.targets.sdist]
+include = ["vfx_intake", "bin", "skills", "tests", "profile.example.md", "README.md", "pytest.ini"]
+
+[tool.uv]
+# uv caches builds of a local checkout by pyproject.toml only; rebuild when the code changes too (git installs key on the commit)
+cache-keys = [{ file = "pyproject.toml" }, { file = "vfx_intake/**/*.py" }]

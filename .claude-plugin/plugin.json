@@ -1,0 +1,17 @@
+{
+  "name": "vfx-intake",
+  "version": "0.1.0",
+  "description": "Findings: the agent reads a person's chats, calls and mail (or bus events), shows the tasks addressed to them as cards, and on «берём» files them into a gate repo or the agent's memory.",
+  "author": {
+    "name": "MAY4VFX"
+  },
+  "repository": "https://github.com/MAY4VFX/vfx-intake",
+  "keywords": [
+    "intake",
+    "findings",
+    "triage",
+    "vfx",
+    "mcp"
+  ],
+  "license": "MIT"
+}
